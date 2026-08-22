@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "solocloud.host",
-    "port": 25565,
+    "ip": "MrPotato-q0g6.aternos.me",
+    "port": 57410,
     "version": "1.20.1",
     "try-creative": false
   },
